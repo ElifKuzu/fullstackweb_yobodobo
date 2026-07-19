@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur eos veritatis eaque fuga veniam illo omnis, quae laboriosam esse laudantium quaerat facilis. Ipsum amet laborum fugiat aliquid officiis voluptatem at!</p>
+    <h1>Header 1</h1>
+    <h2>Header 2</h2>
+    <h3>Header 3</h3>
+    <h4>Header 4</h4>
+    <h5>Header 5</h5>       
+    <h6>Header 6</h6>
+
+    <a href="http://yobodobo.com">Siteyi Ziyaret Et</a>
+<!-- <a etiketi ile farklı bir bağlantı oluşturabiliriz -->
+
+    <img src="/wwwroot/istanbul.png" alt="Istanbul manzarası">
+    <h6>Header 6</h6>
+    <img src="/ege.png" alt="ege manzarası">
+
+    <!-- "./" img dosyası aynı klasörden alınırken kullanılır. "/" dış klasörden alınırken kullanılır.  -->
+
+    <ul> <!-- sirasiz listelerde kullanilir -->
+        <li>List item 1</li>
+            <ol> <!-- sirali listelerde kullanilir ve ayni zamanda ol etiketini ul etiketinin alt etiketi olarak da kullanabiliriz. -->
+                <li>Ordered list item 1</li>
+                <li>Ordered list item 2</li>
+                <li>Ordered list item 3</li>
+            </ol>
+        <li>List item 2</li>
+        <li>List item 3</li>
+    </ul>
+    <ol> <!-- sirali listelerde kullanilir ve ayni zamanda ol etiketini ul etiketinin alt etiketi olarak da kullanabiliriz. --> 
+        <li>Ordered list item 1</li>
+        <li>Ordered list item 2</li>
+        <li>Ordered list item 3</li>
+    </ol>
+
+    <table>
+        <caption>Satış Tablosu</caption>
+        <thead>
+            <tr>
+                <th>Header 1</th>
+                <th>Header 2</th>
+                <th>Header 3</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Data 1</td>
+                <td>Data 2</td>
+                <td>Data 3</td>
+            </tr>
+        </tbody>
+    </table><br><br> 
+<!-- br etiketi ile satir atlayabiliriz -->
+
+    <form action="feedback">
+        <label for="ad">Adınız:</label> 
+<!-- form öğeleri için etiketini tanımlıyoruz. ör: buradaki input nedir.  -->
+        <input type="text" 
+        placeholder="Adınız.." > <br><br>
+        <label for="ad">Bize neden ulaşıyorsunuz?</label>
+         <select name="" "id="">
+            <option value="sikayet">Şikayet</option>
+            <option value="oneriler">Öneriler</option>
+            <option value="sorular">Sorular</option>
+        </select><br><br>
+        <textarea name="" id="" ></textarea> 
+<!-- textarea etiketi ile çok satırlı metin girişi yapılabilir -->
+        <input type="submit">
+        <button type="submit">Gönder</button>
+
+    </form>
+
+    <p class="intro" id="main" style="color: red; "title ="tooltip">lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+    <!-- bunlar global attributelerdir. class dediğimiz şey css ve java için bir grup oluşturmaktır. class tüm grubu etkiler, o gruptaki elemanların her birini ayrı ayrı etkilemesini istiyorsam ID kullanırız.  -->
+    
+</body>
+
+</html>

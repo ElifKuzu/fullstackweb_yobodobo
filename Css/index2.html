@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            color: red;
+        }
+        .resim {
+            color: blue;
+        }
+        #unique {
+            color: green;
+        }
+        nav ul li a {
+            text-decoration: none;
+        }
+    <!-- Burada child parent işlemleri yapılarak hedefteki etiketin stilini belirliyoruz -->    
+
+        
+    </style>
+<!--normal bir etikete ulaşmak istiyorsanız etiketin adı ile yukarıdaki gibi yazılabilir. Bu şekilde tüm p etiketlerine bu renk uygulanır. Class ile belirtilen etiketlere özel stiller uygulanabilir. Id e ulaşmak istiyorsanız da #unique ile ulaşılabilir.
+Burada da etiket, class ve id baskınlık olarak devreye giriyor.
+Css de hiyerarşi genelden özele doğru yazılır. Hiyerarşide sonradan yazdığınız stiller daha yüksek öncelikli olur. Bu nedenle genelden özele doğru yazılmalıdır. -->
+</head>
+<body>
+    <p>paragraf</p>
+    <p class="resim">Manzara</p>
+    <p id="unique">Id Paragraf</p>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <a href="#">Hakkımızda</a></li>
+
+<!-- anasayfanın altındaki çizginin olmasını istemiyorsanız text-decoration: none; -->
+
+</body>
+</html>

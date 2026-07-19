@@ -1,0 +1,51 @@
+<!-- semantic etiketler : web sayfasının yapısını ve içeriğini daha anlamlı hale getirmek için kullanılır. Html5 ile eklendi. Arama motorlarının ekran okuyucuları içeriği daha anlamlı hale getirir. Web sitesi 3 parçadan oluşur : Header (link başlık), Body (içerik) ve Footer (alt açıklamalar) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <head> 
+        <h1>Latest News</h1>
+        <nav> <!-- semantic in daha anlamlı hale getirmesi için <li etiketini nav içinde konumlandırırız. nav buton sistemi oluşturmak için kullanılır -->
+            <li><a href="#">Home</a></li>
+            <li><a href="#">World</a></li>
+            <li><a href="#">Politics</a></li>
+            <li><a href="#">Sports</a></li>
+        </ul>
+        </nav>
+   </head> 
+    <main> <!-- sayfadaki gerçek içerikler main in içerisindedir. -->
+        <article> <!-- tüm sayfadaki içerikten bağımsız anlamlı içerik. O sayfada tüm sayfadan bağımsız içerikler yer alır.  -->
+            <h2>Big News Event Today</h2>
+            <p><time datetime="2026-08-06">August 6, 2026</time></p>
+            <figure> 
+                <img src="/ege.png" alt="ege manzarası"> 
+
+<!-- figcaption resmin daha iyi bir şekilde öne çıkarılması için kullanılır. -->
+
+                <figcaption>Ege Manzarası</figcaption>
+            </figure>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+            <section>
+                <h3>Event Details</h3>
+                <p>More information about the event...</p>
+            </section>
+        </article>
+        <aside> <!-- ilgili içeriklerin açıklamasını bu kısma yazıyoruz -->
+            <h3>Related Articles</h3>
+            <ul>
+                <li><a href="#">Related Article 1</a></li>
+                <li><a href="#">Related Article 2</a></li>
+                <li><a href="#">Related Article 3</a></li>
+            </ul>
+        </aside>
+    </main>
+    <footer> <!-- footer sayfanın alt kısmında yer alır. -->
+        <p>&copy; 2026 My News Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>

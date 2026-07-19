@@ -1,0 +1,21 @@
+<!--iskeletini oluşturduğumuz sitenin resmi formatı. Css ve html i 3 farklı şekilde ilişkilendirebiliyoruz. Inline, Internal, External -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/wwwroot/css/style.css">
+<!-- link etiketi ile external css dosyası ilişkilendirilir. Çünkü tek sayfayı koda boğmak istemeyiz. -->
+    <title>Document</title>
+    <style>
+        p {
+            color: green;
+        }
+    </style>
+<!-- style etiketi ile internal css dosyası ilişkilendirilir. Doğrudan sayfa içine yazılır.Internal devreye girdiğinde external devredışı kalıyor. -->
+</head>
+<body>
+    <p style="color: blueviolet;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+<!-- style etiketi ile inline css dosyası ilişkilendirilir. Doğrudan etiket içine yazılır. Inline devreye girdiğinde internal ve external devredışı kalıyor. -->
+</body>
+</html>

@@ -1,0 +1,5 @@
+p {
+    color: red !important;
+}
+
+<!-- Bu CSS dosyası, HTML sayfasındaki tüm <p> etiketlerinin metin rengini kırmızı olarak ayarlamak için kullanılır. !important ifadesi, bu stilin diğer stiller tarafından geçersiz kılınmasını önler. -->
