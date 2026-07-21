@@ -1,0 +1,40 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        body {
+            margin: 0; /* sayfanın kenar boşluğunu kaldırır */
+            padding: 0; /* sayfanın iç boşluğunu kaldırır. Burada margin ve padding in sitenin her yerinde aynı olmasını istediğimizi belirtmiş oluyoruz.*/ 
+          }
+        .box {
+            width: 200px;
+            height: 200px;
+            border: 5px solid black; /* Kenarlık ekler */
+            margin: 20px auto; /* Dış boşluk ekler. İki şekil arasındaki boşluğu belirliyoruz.*/
+            padding: 50px; /* İç boşluk ekler. İç hacmi büyütüyor. objenin kendisi de büyür. Kenarlık ile yazı arasındaki boşluğu belirliyoruz. */
+
+        }
+
+        .rounded-box {
+            width: 200px;
+            height: 100px;
+            border: 5px solid black; /* Kenarlık ekler */
+            border-radius: 1px 100px 10px 100px; /* Kenarları yuvarlatır */
+        }
+
+    </style>  
+  <!-- style etiketinden sonra ya * deriz ya da body etiketini kullanırız. -->
+  <!-- border-radius da 2 değer verilirse, ilk değer sol üst, sağ alt ; ikinci değer sağ üst, sol alt  ya da 50% de yazabiliriz, bu da yuvarlak kenarları oluşturur.-->
+
+  <!-- margin padding : margin - objemizin dış taraftaki boşluğu ; padding - objemizin iç taraftaki boşluğu -->
+
+</head> 
+<body>
+  <div class="box">Kenarlık</div>
+  <div class="rounded-box">Yuvarlak Kenarlık</div>  
+<!-- div i section gibi düşünebiliriz. -->
+</body>
+</html>

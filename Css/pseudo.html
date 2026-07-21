@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        a{
+            text-decoration: none;
+            color: blue;
+        
+        }
+        .button{
+            background-color: #9eaf4c;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin: 20px;
+            
+        }
+        a:hover{
+            color: red;
+        }
+        .button:active{
+            background-color: #634c9e;
+        }
+        li:nth-child(2n){
+            background-color: lightgray;
+        }
+    </style>
+
+<!-- nth-child (2n) 2 ve katlarının arka plan rengini değiştirir. -->
+<!-- pseudo class lar yalancı sınıflar anlamına geliyor. -->
+</head>
+<body>
+    <a href="#" class="button">Click</a> 
+    <ul>
+        <li>List item 1</l>
+        <li>List item 2</li>
+        <li>List item 2</li>
+    </ul>
+</body>
+</html>

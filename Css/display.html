@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .block{
+            width: 300px;
+            height: 300px;
+            border: 1px solid rgb(208, 19, 183);
+            display: inline-block;
+            margin-bottom: 75px;
+        }
+        .flex-container{
+            display: flex;
+            justify-content: space-between;
+            background-color: rgb(35, 57, 202);
+            padding: 10px;
+           
+        }
+        .flex-item{
+            background-color: rgb(153, 201, 21);
+            padding: 10px;
+            margin: 10px;
+        }
+        .grid-container{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            background-color: rgb(35, 57, 202);
+            padding: 10px;  
+            
+        }
+        .grid-item{
+            background-color: rgb(251, 252, 253);
+            padding: 10px;
+            margin: 10px;
+        }
+    </style>
+<!-- inline özellikli içeriklere hiç bir şekilde boyut ataması yapılamıyor. İçerik kadar yer kaplar.block yaparsak da alt alta gelir. inline-block yaparsak da yan yana gelir. Yani ınline gibi davran ve boyut atayabilirsin. none dediğimizde içerik yok olur.-->
+</head>
+<body>
+    <div class="block">Blok içeriği </div>
+    <div class="block">Blok içeriği </div>
+
+   <div class="flex-container">
+        <div class="flex-item">Item 1  </div> 
+        <div class="flex-item">Item 2  </div> 
+        <div class="flex-item">Item 3  </div>
+        <div class="flex-item">Item 1  </div> 
+        <div class="flex-item">Item 2  </div> 
+        <div class="flex-item">Item 3  </div>
+        <div class="flex-item">Item 1  </div> 
+        <div class="flex-item">Item 2  </div> 
+        <div class="flex-item">Item 3  </div>
+<!-- ana div açıyoruz sonra ana div in altına alt divler oluşturup alt div leri ana dive göre alt divleri şekillendiriyoruz. -->
+   </div>
+<div class="grid-container">
+        <div class="grid-item">Item 1  </div> 
+        <div class="grid-item">Item 2  </div> 
+        <div class="grid-item">Item 3  </div>
+        <div class="grid-item">Item 1  </div> 
+        <div class="grid-item">Item 2  </div> 
+        <div class="grid-item">Item 3  </div>
+<!-- grid container da kaç adet fr yazılırsa satırdaki sütun sayısı belirlenir. Block dediğimiz satırın tamamını kaplar. flex tek satır içini doldur. Grid ise ızgara sistemidir.-->
+   </div>
+
+
+</body>
+</html>
