@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        header{
+            background-color: rgb(235, 206, 240);
+            color: rgb(176, 172, 172);
+            padding: 20px;
+            
+        }
+        .navbar ul{
+            list-style-type: none;
+            display: flex;
+            justify-content: center;
+    
+        }
+        .navbar ul li{
+            margin: 0 15px;
+        }
+        .navbar ul li a{
+            text-decoration: none;
+            color: rgb(12, 12, 12);
+            padding: 10px 15px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease-in-out;
+        } 
+        .navbar ul li a:hover{
+            background-color: rgb(101, 100, 100);
+            color: #333;
+        }
+        section{
+            text-align: center;
+            margin: 30px 0;
+            padding: 15px;
+        }
+        .profile-picture img{
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            transition: transform 0.3s ease-in-out;
+            
+        }
+        .profile-picture img:hover{
+            transform: scale(1.1);
+        }
+        .info-container{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            align-items: center;
+        } 
+        .info{
+            width: 200px;
+            padding: 20px;
+            margin: 20px;
+            text-align: center;
+            background-color: rgb(235, 206, 240);
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out;
+         
+        }
+        .info:hover{
+            transform: translateY(-10px);
+        }
+        #Education h2, #Education p{
+            margin-bottom: 15px;
+
+        }
+        .project-container{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .project-card{
+            width: 30%;
+            margin:0;
+            text-align: center;
+            position: relative;
+        }
+        .project-card img{
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+        .project-overlay{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 12px;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+            color:azure;
+        }
+        .project-card:hover .project-overlay{
+            opacity: 1;
+        }
+        @media only screen and (max-width: 480px){
+            .user-card,
+            .project-card{
+                width: 100%;
+                background-color: #333;
+                margin-bottom: 10px;
+                border-radius: 8px;
+            }
+        }
+        .user-card-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 0;
+            width: 100%;
+            margin-top: 30px;
+            padding: 0;
+        }
+
+        .user-card {
+            width: 280px;
+            padding: 25px 20px;
+            background-color: white;
+            border: 1px solid rgb(235, 206, 240);
+            border-radius: 16px;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+            text-align: center;
+
+            transition:
+                transform 0.3s ease-in-out,
+                box-shadow 0.3s ease-in-out;
+        }
+
+        .user-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+        }
+
+        .user-card img {
+            width: 100px;
+            height: 100px;
+            object-fit: ;
+            border-radius: 50%;
+            border: 4px solid rgb(235, 206, 240);
+        }
+
+        .user-card h2 {
+            margin: 15px 0 6px;
+            font-size: 23px;
+        }
+
+        .user-title {
+            margin: 0 0 15px;
+            color: #777;
+            font-size: 15px;
+        }
+
+        .user-details {
+            text-align: left;
+            margin-top: 18px;
+        }
+
+        .user-details p {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 12px 0;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .user-details i {
+            width: 18px;
+            color: rgb(176, 111, 188);
+            text-align: center;
+        }
+
+        .contact-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 11px 22px;
+            background-color: rgb(202, 145, 212);
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+        }
+
+        .contact-button:hover {
+            background-color: rgb(166, 102, 178);
+        }
+        @media only screen and (max-width: 600px) {
+        .user-card-container {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .user-card {
+            width: 100%;
+            max-width: 350px;
+        }
+    }
+    </style>
+
+<!-- #Education h2 , #Education p hem h2 e hem de p e aynı özellikleri ata anlamına geliyor. -->
+<!-- navbar ul şeklinde child ilişkisi ama nav.ul dersek nav ı ayrı ul i ayrı yapmış oluruz. Etkileşimleri Javascript de yapacağız. Css de yapamıyoruz.-->  
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#Porforyo">Porforyo</a></li>
+                <li><a href="#Education">Education</a></li>
+                <li><a href="#Comments">Comments</a></li>  
+            </ul>
+        </nav>
+    </header>
+    <section id="Home">
+        <div class="profile-picture">
+            <img src="/wwwroot/ankara.png" alt="Profile Picture">
+        </div>
+        <h1>Welcome to My Portfolio</h1>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis veritatis debitis dolores labore voluptatem voluptates sed sint, doloremque ea ut atque consequuntur eius soluta aperiam maiores fugiat rem recusandae asperiores!</p>
+    </section>
+    
+    <section id="Porforyo">
+        <h2>My Projects</h2>
+        <p>Hobilerim</p>
+        <div class="info-container">
+            <div class="info"><i class="fa-solid fa-code"></i>
+            <p>Backend</p></div>
+            <div class="info"><i class="fa-solid fa-code"></i>
+            <p>Frontend</p></div>
+            <div class="info"><i class="fa-solid fa-code"></i>
+            <p>Game</p></div>
+            <div class="info"><i class="fa-solid fa-code"></i>
+            <p>Mobile App</p></div>
+
+           
+        </div>
+    </section>
+    <section id="Education">
+        <h2>Eğitimler</h2>
+        <p>Aldığım Eğitimler.</p>
+        <div class="project-container"> 
+            <div class ="project-card">
+                <img src= "/wwwroot/eskisehir.jpeg" alt="">
+                <div class="project-overlay">
+                    <p>Lorem ipsum dolor sit amet.</p>
+                </div>
+            </div>
+            <div class ="project-card">
+                <img src= "/wwwroot/eskisehir.jpeg" alt="">
+                <div class="project-overlay">
+                    <p>Lorem ipsum dolor sit amet.</p>
+                </div>
+            </div>
+            <div class ="project-card">
+                <img src= "/wwwroot/eskisehir.jpeg" alt="">
+                <div class="project-overlay">
+                    <p>Lorem ipsum dolor sit amet.</p>
+                </div>
+            </div>
+        </div>
+
+<!-- Eğitimlerin altındaki kullanıcı kartı -->
+    <div class="user-card-container">
+        <aside class="user-card">
+            <img src="/wwwroot/istanbul.png"
+                alt="User profile picture">
+            <h2>user1</h2>
+            <p class="user-title">
+                Full Stack Developer
+            </p>
+            <div class="user-details">
+                <p><i class="fa-solid fa-location-dot"></i>
+                    İstanbul, Türkiye
+                </p>
+                <p><i class="fa-solid fa-envelope"></i>
+                    user1@example.com
+                </p>
+                <p><i class="fa-solid fa-graduation-cap"></i>
+                    Web Development Student
+                </p>
+                <p><i class="fa-brands fa-github"></i>
+                    github.com/username
+                </p>
+            </div>
+            <a href="mailto:user1@example.com"
+                class="contact-button">
+                Contact Me
+            </a>
+        </aside>
+        <aside class="user-card">
+            <img src="/wwwroot/ankara.png"
+                alt="User profile picture">
+            <h2>user2</h2>
+            <p class="user-title">
+                Full Stack Developer
+            </p>
+            <div class="user-details">
+                <p><i class="fa-solid fa-location-dot"></i>
+                    Ankara, Türkiye
+                </p>
+                <p><i class="fa-solid fa-envelope"></i>
+                    user2@example.com
+                </p>
+                <p><i class="fa-solid fa-graduation-cap"></i>
+                    Web Development Student
+                </p>
+                <p><i class="fa-brands fa-github"></i>
+                    github.com/username
+                </p>
+            </div>
+            <a href="mailto:user2@example.com"
+                class="contact-button">
+                Contact Me
+            </a>
+        </aside>
+        <aside class="user-card">
+            <img src="/wwwroot/eskisehir.jpeg"
+                alt="User profile picture">
+            <h2>user3</h2>
+            <p class="user-title">
+                Full Stack Developer
+            </p>
+            <div class="user-details">
+                <p><i class="fa-solid fa-location-dot"></i>
+                    Eskişehir, Türkiye
+                </p>
+                <p><i class="fa-solid fa-envelope"></i>
+                    user3@example.com
+                </p>
+                <p><i class="fa-solid fa-graduation-cap"></i>
+                    Web Development Student
+                </p>
+                <p><i class="fa-brands fa-github"></i>
+                    github.com/username
+                </p>
+            </div>
+            <a href="mailto:user3@example.com"
+                class="contact-button">
+                Contact Me
+            </a>
+        </aside>
+    </div>
+    </section>
+</body>
+</html>
+
