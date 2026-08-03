@@ -1,0 +1,27 @@
+@model List<Basics.Models.Bootcamp>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootcamp Kursları</title>
+</head>
+
+<body>
+    <h1>Bootcamp Kursları</h1>
+
+    @foreach (var kurs in Model)
+    {
+        <div>
+            <h2>@kurs.Name</h2>
+
+            <p>@kurs.Description</p>
+
+            <img src="/images/@(kurs.Id).png"
+                 alt="@kurs.Name"
+                 width="400">
+        </div>
+    }
+</body>
+</html>

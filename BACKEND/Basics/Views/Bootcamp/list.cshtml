@@ -1,0 +1,26 @@
+@model List<Bootcamp>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+<body>
+    <h1>Bootcamps</h1>
+    <img src="/images/3.png"
+        alt="Test görseli"
+        width="400" />
+    <ul>
+        @foreach (var bootcamp in Model)
+        {
+            <div id="kurs_@bootcamp.Id">
+                <h2>@bootcamp.Name</h2>
+                <img src="/images/@(bootcamp.Id).png"
+                    alt="@bootcamp.Name"
+                    width="400" />
+            </div>
+        }
+    </ul>
+</body>
+</html>
